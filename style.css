@@ -127,3 +127,6 @@ details p{margin-top:10px;color:var(--muted)}
   .hero-grid,.split{grid-template-columns:1fr}
   .hero-card{max-width:420px}
 }
+
+a.store{color:#fff}
+a.store:hover{text-decoration:none;color:var(--cyan)}
